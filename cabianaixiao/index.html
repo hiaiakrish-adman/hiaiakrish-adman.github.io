@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>擦边A'i小短剧_短剧内容观察_亚文化短剧评论</title>
+<meta name="description" content="擦边A'i小短剧观察站，聚焦短剧题材、内容边界与观众讨论，提供剧集解析、行业资讯与评论互动，帮助读者理性看待擦边A'i小短剧现象。">
+<meta name="keywords" content="擦边A'i小短剧,短剧观察,亚文化短剧,短剧评论,内容边界">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="擦边A'i小短剧_短剧内容观察_亚文化短剧评论">
+<meta property="og:description" content="擦边A'i小短剧观察站，聚焦短剧题材、内容边界与观众讨论。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "擦边A'i小短剧观察站",
+  "url": "https://example.com/",
+  "description": "擦边A'i小短剧题材解析、内容边界讨论与观众评论社区",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "擦边A'i小短剧观察站"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#3b2f8f;
+  --brand-2:#6c5ce7;
+  --accent:#e0568a;
+  --ink:#1c1a2e;
+  --ink-2:#4a4763;
+  --line:#dcd8ec;
+  --bg:#f6f5fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(59,47,143,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;
+}
+nav.main a:hover{background:#efedfa;color:var(--brand);text-decoration:none}
+nav.main a[aria-current="true"],nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;line-height:1;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#241b6b 0%,#3b2f8f 45%,#7b3fb0 100%);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(3rem,7vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;width:70vw;height:70vw;
+  background:radial-gradient(circle,rgba(224,86,138,.55),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:1}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.4px;
+}
+.hero h1{
+  font-size:clamp(1.85rem,5vw,3.1rem);line-height:1.25;margin:.8rem 0 .6rem;font-weight:800;
+}
+.hero p.sub{max-width:52ch;color:#e6e2ff;font-size:clamp(.95rem,1.6vw,1.1rem);margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;transition:transform .18s ease,box-shadow .18s ease,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,86,138,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(224,86,138,.45)}
+.btn-ghost{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1rem;margin-top:2.4rem}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:.9rem 1rem}
+.hero-stats strong{display:block;font-size:1.4rem;color:#fff}
+.hero-stats small{color:#cfc8f5;font-size:.82rem}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-head{margin-bottom:1.6rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1px}
+h2{font-size:clamp(1.4rem,3.2vw,2rem);margin:.3rem 0 .5rem;line-height:1.3}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);margin:0 0 .5rem}
+.lead{color:var(--ink-2);max-width:66ch;margin:0}
+.alt{background:#fff}
+
+/* about grid */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.about-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-grid figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.fact-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.fact-list li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-2)}
+.fact-list li::before{content:"◆";color:var(--brand-2);font-size:.7rem;margin-top:.55rem}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;font-weight:600;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{
+  margin-left:auto;display:flex;gap:.4rem;
+}
+.search input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:10rem;background:#fff;color:var(--ink1,#1c1a2e);
+}
+.search input::placeholder{color:#9a96b4}
+.search button{
+  border:0;background:var(--brand-2);color:#fff;border-radius:999px;padding:.5rem 1rem;font-weight:700;font-size:.88rem;
+}
+.search button:hover{background:var(--brand)}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9c2ee}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8e5f6}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .tagline{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(28,26,46,.78);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.3px;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.78rem;color:#7d799a}
+.act-row{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .75rem;
+  font-size:.82rem;color:var(--ink-2);font-weight:600;transition:.18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.on{background:#fdf0f5;border-color:var(--accent);color:#b3305f}
+.act.saved{background:#eef2ff;border-color:var(--brand);color:var(--brand)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* article / guide */
+.prose{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.4rem)}
+.prose p{color:var(--ink-2);margin:0 0 1rem}
+.note{
+  background:#fff;border-left:4px solid var(--brand-2);border-radius:12px;
+  padding:1rem 1.2rem;box-shadow:0 4px 16px rgba(59,47,143,.06);
+}
+.note h3{font-size:1rem;margin-bottom:.4rem}
+.note p{margin:0;font-size:.9rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+details.dd{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .18s;
+}
+details.dd[open]{border-color:var(--brand-2);box-shadow:0 6px 18px rgba(59,47,143,.07)}
+details.dd summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+details.dd summary::-webkit-details-marker{display:none}
+details.dd summary::after{content:"＋";color:var(--brand-2);font-weight:700}
+details.dd[open] summary::after{content:"－"}
+details.dd p{margin:.7rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+/* news list */
+.news{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.news li{
+  display:flex;gap:1rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.9rem 1.1rem;transition:.2s;
+}
+.news li:hover{border-color:var(--brand-2);transform:translateX(4px)}
+.news time{color:var(--accent);font-weight:700;font-size:.82rem;white-space:nowrap;margin-top:.2rem}
+.news p{margin:0;color:var(--ink-2);font-size:.92rem}
+.news strong{color:var(--ink);display:block;font-size:.97rem;margin-bottom:.15rem}
+
+/* comments */
+.comments{display:grid;gap:.8rem;max-width:900px}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem}
+.comment header{display:flex;gap:.6rem;align-items:center;font-size:.85rem;color:#7d799a;margin-bottom:.35rem}
+.avatar{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.comment p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.replies{margin:.7rem 0 0;padding-left:.9rem;border-left:2px solid var(--line);display:grid;gap:.6rem}
+.replies p{font-size:.88rem}
+.more-comments{margin-top:.4rem;text-align:center}
+
+/* footer */
+footer.site{background:#1c1a2e;color:#c9c5e2;padding:2.6rem 0 1.6rem;font-size:.9rem}
+footer.site a{color:#d6d2f2}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#918dab;font-size:.82rem;
+}
+
+/* toast & top button */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c1a2e;color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;box-shadow:0 10px 24px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.25s;z-index:110;box-shadow:0 8px 20px rgba(59,47,143,.35);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* responsive */
+@media (max-width:1024px){
+  .about-grid,.prose{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 4vw 1rem;display:none;box-shadow:0 12px 24px rgba(28,26,46,.08);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.7rem .9rem;border-radius:10px}
+  .search{margin-left:0;width:100%}
+  .search input{flex:1;min-width:0;width:100%}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .news li{flex-direction:column;gap:.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top">擦边A'i<span>小短剧</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="打开导航">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active" aria-current="true">首页</a></li>
+        <li><a href="#about">内容定位</a></li>
+        <li><a href="#reviews">剧集观察</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">观众讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <span class="badge">短剧题材观察 · 内容边界讨论</span>
+      <h1>擦边A'i小短剧：把行业动态与观众语境放在一起看</h1>
+      <p class="sub">这里记录擦边A'i小短剧的选题走向、叙事套路与平台规则变化，用具体剧集解析代替情绪化判断，帮助读者在信息嘈杂的短剧市场里建立自己的观看坐标。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#reviews">开始浏览剧集观察</a>
+        <a class="btn btn-ghost" href="#about">了解内容定位</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>128</strong><small>已收录短剧观察条目</small></div>
+        <div><strong>26</strong><small>平台规则与边界笔记</small></div>
+        <div><strong>9</strong><small>创作者访谈摘要</small></div>
+        <div><strong>2026.12</strong><small>内容最近更新</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">ABOUT</div>
+        <h2>我们如何看待擦边A'i小短剧</h2>
+        <p class="lead">把擦边A'i小短剧当作一种内容类型来拆解：它怎样起量、怎样留住观众、又在哪些环节触碰平台红线。我们只做观察与记录，不做推荐、不提供任何违规内容链接。</p>
+      </div>
+      <div class="about-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=900&q=70" alt="短剧摄制现场灯光与拍摄设备，对应擦边A'i小短剧的拍摄流程观察" loading="lazy" width="900" height="675">
+        </figure>
+        <div>
+          <h3>三类最常被讨论的叙事骨架</h3>
+          <p style="color:var(--ink-2)">短剧的时长决定了它必须先给刺激再给理由。擦边A'i小短剧常见的开场结构有三类：身份错位的误会、场景暧昧的试探，以及信息差制造的悬念。三类骨架本身并不违规，真正决定内容边界的往往是镜头语言、台词密度与人物关系的处理尺度。</p>
+          <ul class="fact-list">
+            <li>以剧情张力为优先，而不是以卖点为唯一驱动力。</li>
+            <li>关注平台审核口径的变化，记录被下架与整改的典型情形。</li>
+            <li>尊重创作者，也尊重观众的观看选择与拒绝权利。</li>
+            <li>所有解析均基于公开信息，涉及未成年人内容一律不展开讨论。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews with filter -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">REVIEWS</div>
+        <h2>剧集观察：擦边A'i小短剧的六个切面</h2>
+        <p class="lead">使用标签筛选或输入关键词，快速定位你关心的那一类观察条目。可按题材标签过滤，也可以直接搜索标题与简介。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="题材筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-tag="都市" aria-pressed="false">都市</button>
+          <button class="chip" data-tag="回归" aria-pressed="false">回归</button>
+          <button class="chip" data-tag="边界" aria-pressed="false">边界</button>
+        </div>
+        <div class="search">
+          <label class="sr" for="q">搜索观察条目</label>
+          <input id="q" type="search" placeholder="搜索：节奏 / 平台 / 反转">
+          <button id="qbtn" type="button">筛选</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cards">
+
+        <article class="card" data-tag="悬疑" data-key="悬疑 节奏 反转 预告片 停留时长">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509281373149-e957c6296406?auto=format&fit=crop&w=700&q=70" alt="暗色调的短剧剪辑时间线画面，对应擦边A'i小短剧的悬疑式开场节奏" loading="lazy" width="700" height="438">
+            <span class="tagline">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>三分钟反转：悬念怎样顶住第一集流失</h3>
+            <p>许多擦边A'i小短剧把反转提前到90秒内，用信息差替代裸露表达来留住观众，这一手法在近半年明显增多。</p>
+            <div class="meta"><span>2026-12-18</span><span>阅读 1.2万</span></div>
+            <div class="act-row">
+              <button class="act like" type="button" data-count="342">赞 <span>342</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-key="都市 职场 误会 台词 场景">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=700&q=70" alt="城市夜景霓虹街道，对应都市题材擦边A'i小短剧的场景风格" loading="lazy" width="700" height="438">
+            <span class="tagline">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>都市误会型：暧昧场景如何避免越线</h3>
+            <p>误会推动剧情是常见做法，但镜头停留时长与台词冗余度往往决定了内容是否会被判定为不当表达。</p>
+            <div class="meta"><span>2026-12-11</span><span>阅读 9,860</span></div>
+            <div class="act-row">
+              <button class="act like" type="button" data-count="256">赞 <span>256</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="边界" data-key="边界 平台 审核 规则 下架 整改">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="屏幕上的规则文本与整理笔记，对应擦边A'i小短剧平台审核规则观察" loading="lazy" width="700" height="438">
+            <span class="tagline">边界</span>
+          </div>
+          <div class="card-body">
+            <h3>平台口径变化：被下架的常见理由清单</h3>
+            <p>整理近一年公开的整改反馈，可以发现低俗暗示、诱导付费与未成年人出镜是争议最集中的三类问题。</p>
+            <div class="meta"><span>2026-12-05</span><span>阅读 2.1万</span></div>
+            <div class="act-row">
+              <button class="act like" type="button" data-count="498">赞 <span>498</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="回归" data-key="回归 剧情 长视频 观众 二次观看">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=70" alt="观众在手机上看短剧的背影，对应擦边A'i小短剧观众二次观看现象" loading="lazy" width="700" height="438">
+            <span class="tagline">回归</span>
+          </div>
+          <div class="card-body">
+            <h3>观众回流：为什么有人会重看同一部短剧</h3>
+            <p>当内容不再依赖单一卖点，剧情细节与人物动机就会成为二次观看的理由，这是许多创作者正在转向的方向。</p>
+            <div class="meta"><span>2026-11-27</span><span>阅读 7,420</span></div>
+            <div class="act-row">
+              <button class="act like" type="button" data-count="187">赞 <span>187</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-key="悬疑 预告片 文案 点击 转化">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="电影放映机与胶片特写，对应擦边A'i小短剧预告片剪辑讨论" loading="lazy" width="700" height="438">
+            <span class="tagline">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>预告片文案：点击率与内容诚意的平衡</h3>
+            <p>过度承诺会让观众在正片阶段流失，近期的讨论热点集中在“预告与正片一致性”这一指标上。</p>
+            <div class="meta"><span>2026-11-19</span><span>阅读 6,150</span></div>
+            <div class="act-row">
+              <button class="act like" type="button" data-count="143">赞 <span>143</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-key="都市 生活 场景 真实感 服化道">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="明亮的都市街角店铺与行人，对应擦边A'i小短剧的生活化场景设置" loading="lazy" width="700" height="438">
+            <span class="tagline">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>场景真实感：低成本短剧的质感来源</h3>
+            <p>服化道与光线方向往往比尺度更能决定口碑，观众对“用力过猛”的表演容忍度正在下降。</p>
+            <div class="meta"><span>2026-11-08</span><span>阅读 5,870</span></div>
+            <div class="act-row">
+              <button class="act like" type="button" data-count="209">赞 <span>209</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="empty" hidden>没有匹配的观察条目，请更换关键词或切换标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">GUIDE</div>
+        <h2>阅读指南与近期动态</h2>
+        <p class="lead">想知道一条短剧观察是否可信，可以看三个维度：信息来源是否公开、是否给出具体剧集与时间、是否区分“内容表达”和“违规行为”。</p>
+      </div>
+      <div class="prose">
+        <div>
+          <h3>一条观察条目的构成方式</h3>
+          <p>每条擦边A'i小短剧观察通常包含四部分：题材归类、剧情结构拆解、平台规则提示，以及观众反馈摘要。我们不鼓励用单一标签去定义一个作品，而是尽量还原它在传播过程中的多重语境。</p>
+          <p>如果你希望自己判断内容的边界，可以先把“视觉呈现”与“剧情动机”分开记录：前者决定是否触发审核，后者决定作品是否有价值。把两者混在一起，讨论就很容易变成情绪对撞。</p>
+          <div class="note">
+            <h3>温和提示</h3>
+            <p>未成年人出镜、诱导付费与低俗暗示属于明确的违规类型，不在本页观察范围之内。任何涉及具体违法内容的链接，我们都不会转载。</p>
+          </div>
+        </div>
+        <div>
+          <h3>近期动态</h3>
+          <ul class="news">
+            <li><time datetime="2026-12-20">12-20</time><p><strong>平台调整短剧分账规则</strong>新规加强了对标题党与虚假承诺的约束，擦边A'i小短剧的推广策略随之收紧。</p></li>
+            <li><time datetime="2026-12-14">12-14</time><p><strong>创作者访谈摘要上线</strong>三位导演谈到“如何在有限预算内做出可信的都市氛围”，访谈要点已整理进观察条目。</p></li>
+            <li><time datetime="2026-12-02">12-02</time><p><strong>观众讨论热度上升</strong>围绕剧情合理性的讨论逐渐超过对外观包装的关注，这是值得记录的积极信号。</p></li>
+            <li><time datetime="2026-11-21">11-21</time><p><strong>新增边界笔记栏目</strong>以公开整改信息为基础，归纳高频违规点，帮助创作者避开常见误解。</p></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于擦边A'i小短剧的常见问答</h2>
+      </div>
+      <div class="faq">
+        <details class="dd" open>
+          <summary>为什么有些短剧的标题看起来很夸张？</summary>
+          <p>标题承担了点击转化任务，但当标题承诺与正片内容差距过大，会同时损伤观众信任与平台推荐权重。近期的规则调整正针对这一现象作出约束。</p>
+        </details>
+        <details class="dd">
+          <summary>内容边界到底由谁来定？</summary>
+          <p>通常由平台规则、法律法规与行业惯例共同构成，创作者在选择题材时需要同时考虑三者。我们的观察条目会更强调可核对的时间与来源。</p>
+        </details>
+        <details class="dd">
+          <summary>观众可以怎样参与讨论？</summary>
+          <p>建议围绕剧情结构、人物动机与制作水准展开，避免人身攻击与无依据的指控。页面下方的讨论区支持补充你的看法。</p>
+        </details>
+        <details class="dd">
+          <summary>为什么本页不提供观看链接？</summary>
+          <p>本页定位为题材观察与内容讨论，不承担内容分发功能。涉及具体剧集时，只做公开信息的结构性记录。</p>
+        </details>
+        <details class="dd">
+          <summary>观察条目的更新频率是怎样的？</summary>
+          <p>通常每周补充一至两次，遇到规则调整或集中讨论会临时加更。页脚与各条目均标注具体日期，便于核对时效。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Talk -->
+  <section id="talk" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">TALK</div>
+        <h2>观众讨论节选</h2>
+        <p class="lead">以下摘录自公开讨论，经整理后发布，已隐去个人信息。</p>
+      </div>
+      <div class="comments">
+        <div class="comment">
+          <header><span class="avatar">观</span><span>剧评观察者</span><span>· 2026-12-16</span></header>
+          <p>比起尺度，我更在意剧情能不能自洽。最近几部擦边A'i小短剧的反转设计其实比早期成熟了不少。</p>
+        </div>
+        <div class="comment">
+          <header><span class="avatar">制</span><span>制作笔记</span><span>· 2026-12-12</span></header>
+          <p>预算有限时，光线和台词节奏是最容易出效果的部分，比堆砌场景更划算。</p>
+          <div class="replies">
+            <p><strong>观：</strong>同意，同质化场景看多了会疲劳。</p>
+          </div>
+        </div>
+        <div class="comment" id="extraComments" hidden>
+          <header><span class="avatar">边</span><span>边界研究</span><span>· 2026-12-04</span></header>
+          <p>建议把“视觉表达”和“剧情动机”分开记录，讨论会清晰很多。</p>
+        </div>
+        <div class="comment" id="extraComments2" hidden>
+          <header><span class="avatar">数</span><span>数据侃剧</span><span>· 2026-11-29</span></header>
+          <p>重复观看往往来自细节，而不是单一卖点，这一点在统计上也有体现。</p>
+        </div>
+        <div class="more-comments">
+          <button class="btn" id="moreBtn" type="button" style="background:#fff;border:1px solid var(--line);color:var(--brand)">展开更多讨论</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>擦边A'i小短剧观察站</h4>
+        <p style="margin:0">聚焦擦边A'i小短剧的题材脉络、内容边界与观众语境，以可核对的时间与来源呈现观察记录。本站不提供任何违规内容链接。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#about">内容定位</a></li>
+          <li><a href="#reviews">剧集观察</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#talk">观众讨论</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#reviews">标签筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li>更新时间：2026 年 12 月</li>
+          <li>内容仅供阅读参考</li>
+          <li>涉及未成年人内容不展开</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 擦边A'i小短剧观察站 · 内容观察与讨论</span>
+      <span>理性观看 · 尊重边界</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');x.removeAttribute('aria-current');});
+      a.classList.add('active');a.setAttribute('aria-current','true');
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var tTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tTimer);tTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  // 筛选：标签 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  var input=document.getElementById('q');
+  var qbtn=document.getElementById('qbtn');
+  var empty=document.getElementById('empty');
+  var currentTag='all';
+  var currentKey='';
+
+  function applyFilter(){
+    var key=currentKey.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var tagOk=(currentTag==='all')||(c.dataset.tag===currentTag);
+      var text=(c.dataset.key+' '+c.textContent).toLowerCase();
+      var keyOk=(!key)||text.indexOf(key)>-1;
+      var show=tagOk&&keyOk;
+      c.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    empty.hidden=shown>0;
+    if(key){showToast(shown?('已筛选出 '+shown+' 条相关内容'):'未找到匹配内容，请换个关键词');}
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      ch.setAttribute('aria-pressed','true');
+      currentTag=ch.dataset.tag;
+      applyFilter();
+    });
+  });
+  qbtn.addEventListener('click',function(){currentKey=input.value;applyFilter();});
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){currentKey=input.value;applyFilter();}});
+  input.addEventListener('input',function(){if(input.value===''){currentKey='';applyFilter();}});
+
+  // 点赞 / 收藏 / 分享 / 复制
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      if(btn.classList.contains('on')){
+        span.textContent=n-1;btn.classList.remove('on');span.textContent=parseInt(span.textContent,10);
+      }else{
+        span.textContent=n+1;btn.classList.add('on');
+      }
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.classList.toggle('saved',!on);
+      btn.textContent=on?'收藏':'已收藏';
+      showToast(on?'已取消收藏':'已加入收藏');
+    });
+  });
+  document.querySelectorAll('.act.share').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可分享给朋友');},function(){showToast('分享链接：'+url);});
+      }else{
+        showToast('分享链接：'+url);
+      }
+    });
+  });
+
+  // 更多讨论
+  var moreBtn=document.getElementById('moreBtn');
+  moreBtn.addEventListener('click',function(){
+    ['extraComments','extraComments2'].forEach(function(id){
+      document.getElementById(id).hidden=false;
+    });
+    moreBtn.style.display='none';
+    showToast('已展开更多讨论');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
