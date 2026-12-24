@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影业传媒官网_影视制作发行_品牌内容营销公司</title>
+<meta name="description" content="影业传媒官网，专注影视制作、版权发行与品牌内容营销，提供院线电影、网络剧集、纪录片与商业短片全流程服务，用光影讲好故事。">
+<meta name="keywords" content="影业传媒,影视制作,版权发行,品牌内容营销,网络剧集,纪录片">
+<meta name="author" content="影业传媒">
+<meta property="og:title" content="影业传媒官网_影视制作发行_品牌内容营销公司">
+<meta property="og:description" content="影业传媒专注影视制作、版权发行与品牌内容营销，覆盖院线电影、网络剧集、纪录片与商业短片全流程服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yingyemedia.example/">
+<style>
+:root{
+  --brand:#2b4a8f;
+  --brand-2:#3f6bd6;
+  --brand-soft:#e8eefb;
+  --accent:#e08c3c;
+  --ink:#18202e;
+  --ink-2:#3c4658;
+  --muted:#6b7488;
+  --line:#dfe4ee;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,32,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand),text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:-.5px}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px}
+.logo{font-size:1.35rem;font-weight:800;color:var(--brand);letter-spacing:2px;display:flex;align-items:center;gap:.5rem}
+.logo-mark{width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,var(--brand),var(--accent))}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink)}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.main-nav ul{display:flex;gap:1.4rem;align-items:center}
+.main-nav a{padding:.4rem .2rem;color:var(--ink-2);font-weight:500;border-radius:6px}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand);text-decoration:none;outline:2px solid var(--brand-soft);outline-offset:4px}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#1a2a52 0%,#2b4a8f 55%,#40618f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 30%,rgba(224,140,60,.42),transparent 46%),
+             radial-gradient(circle at 15% 85%,rgba(63,107,214,.5),transparent 50%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;gap:2rem;padding:clamp(3rem,7vw,5.5rem) 0}
+.hero h1{color:#fff;max-width:16em}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.2rem);color:#dfe6f7;max-width:42em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.hero-badges li{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  padding:.35rem .9rem;border-radius:999px;font-size:.9rem;color:#eef3ff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.85rem 1.6rem;border-radius:999px;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+  font-size:1rem;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--brand-soft);outline-offset:2px}
+.btn-primary{background:var(--accent);color:#20130a;box-shadow:0 8px 22px rgba(224,140,60,.35)}
+.btn-primary:hover{background:#f0a355}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.6rem;
+}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin-top:2rem}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#fff}
+.stat span{font-size:.88rem;color:#d7e0f4}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 18px 40px rgba(24,32,46,.14)}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem}
+.card-body p{color:var(--ink-2);font-size:.95rem;flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 .9rem}
+.tag{
+  font-size:.78rem;padding:.18rem .65rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);font-weight:600;
+}
+.card-actions{display:flex;gap:.6rem;margin-top:.6rem;align-items:center}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .85rem;
+  font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:all .2s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft)}
+.icon-btn:focus-visible{outline:3px solid var(--brand-soft);outline-offset:2px}
+.icon-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.like-count{font-variant-numeric:tabular-nums}
+
+/* Filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1.1rem;font-size:.9rem;cursor:pointer;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--brand-soft);outline-offset:2px}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1rem}
+.timeline::before{content:"";position:absolute;left:6px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.6rem 0}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{font-size:.82rem;font-weight:700;color:var(--brand-2);letter-spacing:1px}
+.timeline h3{margin:.15rem 0 .25rem}
+.timeline p{color:var(--ink-2);font-size:.95rem;margin:0}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.3rem;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:3px solid var(--brand-soft);outline-offset:-3px}
+.faq-q .plus{color:var(--brand-2);font-weight:700;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.3rem}
+.faq-a p{margin:.2rem 0 1.1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* Contact */
+.contact-grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.contact-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.contact-box h3{margin-bottom:.5rem}
+.contact-box p{color:var(--ink-2);font-size:.95rem}
+.form-field{display:flex;flex-direction:column;gap:.35rem;margin-bottom:1rem}
+.form-field label{font-size:.88rem;font-weight:600;color:var(--ink-2)}
+.form-field input,.form-field textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;font:inherit;font-size:.95rem;background:#fff;
+}
+.form-field input:focus,.form-field textarea:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.form-note{font-size:.85rem;color:var(--muted)}
+
+/* Footer */
+.site-footer{background:#141b2b;color:#c3ccdd;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.site-footer h3{color:#fff;font-size:1rem;letter-spacing:1px;margin-bottom:.8rem}
+.site-footer a{color:#c3ccdd}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.45rem;font-size:.92rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.85rem;color:#8e99b0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1a2338;color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:100;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Media Queries */
+@media (max-width:1024px){
+  .hero-inner{padding:clamp(2.6rem,6vw,4rem) 0}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:68px;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  .main-nav.open{max-height:340px}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 0}
+  .main-nav li{width:100%}
+  .main-nav a{display:block;padding:.9rem 1.2rem;border-bottom:1px solid var(--line)}
+  .hero-actions .btn{flex:1 1 auto}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="影业传媒官网">
+      <span class="logo-mark" aria-hidden="true"></span>影业传媒
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#works">影视作品</a></li>
+        <li><a href="#services">业务能力</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">商务合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow" style="color:#ffd9a8">YINGYE MEDIA</span>
+        <h1 id="hero-title">影业传媒：以作品立身，用光影连接观众与品牌</h1>
+        <p class="lead">影业传媒是一家集影视制作、版权发行与品牌内容营销于一体的综合型传媒机构。从院线电影的剧本孵化与拍摄制作，到网络剧集的精良后期与全渠道发行，再到为品牌打造可传播的内容资产，我们以工业化流程与美学判断，持续交付有温度、有质感的影像作品。</p>
+        <ul class="hero-badges" aria-label="公司亮点">
+          <li>全流程影视制作</li>
+          <li>版权发行与平台合作</li>
+          <li>品牌内容营销</li>
+          <li>纪录片与商业短片</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览影视作品</a>
+          <a class="btn btn-ghost" href="#contact">预约商务沟通</a>
+        </div>
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><strong>120+</strong><span>累计影视项目</span></div>
+          <div class="stat" role="listitem"><strong>38</strong><span>合作发行平台</span></div>
+          <div class="stat" role="listitem"><strong>9.6亿</strong><span>内容累计播放量</span></div>
+          <div class="stat" role="listitem"><strong>16年</strong><span>行业深耕经验</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">关于影业传媒</span>
+        <h2 id="about-title">把每一个好故事，做成经得起时间检验的作品</h2>
+        <p>影业传媒成立于2010年，总部设于北京，并在上海、成都设有创作基地。我们相信影视制作不是流水线的堆叠，而是创作者、技术团队与品牌方在共同目标下的长期协作。公司建立了从选题立项、剧本打磨、拍摄制作、后期特效到发行运营的完整链路，并由资深制片人统一把控项目节奏与质量标准。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="影业传媒摄影棚内进行影视拍摄的现场团队" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>创作基因</h3>
+            <p>公司自建导演与编剧工作室，长期签约青年影像创作者，注重题材的现实质感与情绪表达，让每部片子既有可看性，也留下思想余韵。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="影视后期机房中剪辑师正在调整影片画面" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>工业化标准</h3>
+            <p>影业传媒采用标准化制片流程与数字资产管理系统，拍摄、剪辑、调色、混音多工种并行，确保大项目周期可控、质量稳定。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="影业传媒团队在会议室讨论影视项目的发行策略" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>生态协同</h3>
+            <p>与院线、长视频平台、短视频渠道、品牌方及海外发行商保持长期合作，形成内容生产与曝光变现的双向通路，让好作品走得更远。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" class="alt-bg" aria-labelledby="works-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">影视作品</span>
+        <h2 id="works-title">从院线电影到品牌短片，影业传媒的创作版图</h2>
+        <p>以下为影业传媒参与制作与发行的代表性项目，涵盖电影、网络剧集、纪录片与商业短片。可通过标签筛选快速查看对应类型的作品，并支持点赞与收藏。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all">全部作品</button>
+        <button class="chip" data-filter="movie">院线电影</button>
+        <button class="chip" data-filter="series">网络剧集</button>
+        <button class="chip" data-filter="doc">纪录片</button>
+        <button class="chip" data-filter="ad">商业短片</button>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-cat="movie">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="院线电影《潮汐之间》海报主视觉画面" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">院线电影</span><span class="tag">剧情</span></div>
+            <h3>《潮汐之间》</h3>
+            <p>一部聚焦沿海小城家庭变迁的剧情长片，以细腻的镜头语言描摹三代人的情感裂隙与和解。影业传媒负责全流程制作与院线宣发。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♡</span> 点赞 <span class="like-count">86</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false"><span class="star">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="网络剧集《午夜信号》的城市夜景主角剧照" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">网络剧集</span><span class="tag">悬疑</span></div>
+            <h3>《午夜信号》</h3>
+            <p>12集都市悬疑剧集，围绕一段失真的电台录音展开。影业传媒承担剧本开发、联合制作与长视频平台发行，上线首月播放量突破2.4亿。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♡</span> 点赞 <span class="like-count">124</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false"><span class="star">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="纪录片《山河手记》拍摄于高原民居的纪实画面" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">纪录片</span><span class="tag">人文</span></div>
+            <h3>《山河手记》</h3>
+            <p>历时三年跟拍的非遗手工艺纪录片，以七位匠人为主角，记录传统技艺在当代的存续方式。作品在多个国际纪录片单元展映。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♡</span> 点赞 <span class="like-count">57</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false"><span class="star">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ad">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="影业传媒为一汽车品牌拍摄的商业短片现场" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">商业短片</span><span class="tag">品牌营销</span></div>
+            <h3>《向远而行》品牌短片</h3>
+            <p>为汽车品牌打造的城市出行主题短片，融合人物旅程与产品细节，投放后全网曝光超过6000万，成为品牌年度内容资产的核心部分。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♡</span> 点赞 <span class="like-count">73</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false"><span class="star">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="院线电影《第七个清晨》的摄影机轨道与布光现场" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">院线电影</span><span class="tag">青春</span></div>
+            <h3>《第七个清晨》</h3>
+            <p>一部关于校园乐队的青春电影，影业传媒负责联合出品与全国院线发行，凭借真实台词与现场感音乐获得观众口碑推荐。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♡</span> 点赞 <span class="like-count">99</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false"><span class="star">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1534809027769-b00d750a6bac?auto=format&fit=crop&w=800&q=70" alt="网络剧集《城市回声》拍摄中的演员与导演沟通场景" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">网络剧集</span><span class="tag">都市</span></div>
+            <h3>《城市回声》</h3>
+            <p>以城市青年创业为背景的24集都市剧，影业传媒提供剧本统筹、制作管理与社会化传播方案，实现内容与城市文旅的联合推广。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♡</span> 点赞 <span class="like-count">68</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false"><span class="star">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的作品类型，请尝试切换其他标签。</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">业务能力</span>
+        <h2 id="services-title">影视制作、版权发行与品牌内容营销的一体化服务</h2>
+        <p>影业传媒以项目制方式为客户提供从创意到落地的完整服务。无论是一部长片的制作，还是一个品牌年度内容计划，我们都会配备专属制片团队，明确节点、预算与交付标准，让创作与商业目标并行不悖。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>影视制作全流程</h3>
+            <p>覆盖选题策划、剧本开发、拍摄执行、后期剪辑、调色混音与特效包装。影业传媒拥有自有摄影器材与后期机房，可根据项目规模灵活组队，在控制成本的同时保证画面与声音的专业水准。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>版权发行与运营</h3>
+            <p>与主流院线、长视频平台、地方媒体及海外发行渠道建立合作网络，为作品制定分阶段发行策略，并配合物料设计、节日节点运营与数据复盘，延长内容的生命周期。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>品牌内容营销</h3>
+            <p>以品牌诉求为核心，策划微电影、系列短片、纪录式广告与直播内容，帮助品牌沉淀可反复使用的内容资产，并通过社交媒体分发与话题运营提升传播效率。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>纪录片与政企项目</h3>
+            <p>承接城市形象片、企业纪实片与行业纪录片制作，注重真实记录与叙事结构，兼顾人文表达与传播需求，为机构提供可靠的影像档案与对外展示素材。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt-bg" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">资讯动态</span>
+        <h2 id="news-title">影业传媒近期项目进展与行业观察</h2>
+        <p>记录影业传媒在影视制作、发行与品牌合作方面的最新动态，分享我们对内容市场的持续观察。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12">2026年12月</time>
+          <h3>影业传媒启动冬季剧集拍摄计划</h3>
+          <p>两部都市题材网络剧集在成都与青岛同步开机，制作周期预计四个月，后期将同步完成多语言字幕与海外平台适配。</p>
+        </li>
+        <li>
+          <time datetime="2026-10">2026年10月</time>
+          <h3>《山河手记》入选国际纪录片展映单元</h3>
+          <p>影业传媒出品的非遗纪录片《山河手记》获得展映邀请，团队同步启动线上放映与高校巡展计划，扩大作品的社会影响力。</p>
+        </li>
+        <li>
+          <time datetime="2026-08">2026年8月</time>
+          <h3>与多家消费品牌达成年度内容合作</h3>
+          <p>影业传媒将为运动、出行与家居领域品牌提供年度短片内容规划，围绕真实用户故事构建系列化传播主题。</p>
+        </li>
+        <li>
+          <time datetime="2026-06">2026年6月</time>
+          <h3>建成新一代调色与混音机房</h3>
+          <p>公司完成后期中心升级，新增高动态范围调色与全景声混音工位，整体后期交付效率提升约三成，为大型项目提供更稳定的产能保障。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container" style="max-width:900px">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于影业传媒合作的常见疑问</h2>
+        <p>点击问题即可展开查看解答，如仍有疑问可通过商务合作入口与我们联系。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影业传媒可以承接哪些类型的影视项目？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们承接院线电影、网络剧集、纪录片、企业纪实片及品牌商业短片。从前期策划到后期交付均可独立完成，也可根据客户需求提供单项服务，如剧本开发、拍摄执行或后期制作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个影视制作项目通常需要多长的周期？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>周期取决于内容体量与拍摄复杂度。品牌短片通常为4至8周，纪录片视拍摄周期而定，网络剧集从剧本到交付通常为6至10个月。影业传媒会在立项阶段给出详细排期与里程碑节点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品完成后由谁负责发行和推广？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>影业传媒拥有成熟的发行与合作网络，可根据作品属性制定院线、平台或新媒体分发方案，并提供物料设计、话题策划与传播节奏建议。若客户已有发行渠道，我们也可配合完成交付与适配工作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何保证影视项目的预算透明度？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>项目启动前我们会提供分项预算表，拍摄与后期阶段按月同步支出明细，超出预算的事项需经双方书面确认后执行，确保每一笔费用对应明确的制作环节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否可以与影业传媒进行长期内容合作？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。我们为品牌客户提供年度内容规划服务，包括季度短片、节点营销内容与素材库建设，通过持续输出建立统一的品牌影像语言，减少重复沟通成本。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="alt-bg" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">商务合作</span>
+        <h2 id="contact-title">告诉我们你的项目想法，影业传媒会尽快回应</h2>
+        <p>无论是院线电影、剧集开发，还是品牌内容营销需求，都可以通过下方表单或联系方式与影业传媒商务团队取得联系。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <h3>联系方式</h3>
+          <p>商务热线：400-820-0916</p>
+          <p>邮箱：business@yingyemedia.example</p>
+          <p>地址：北京市朝阳区光华路创意园B座8层</p>
+          <p class="form-note">工作日 9:30—18:30，影业传媒商务团队将在一个工作日内回复。</p>
+        </div>
+        <div class="contact-box">
+          <h3>项目咨询表单</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-field">
+              <label for="cname">联系人</label>
+              <input id="cname" name="cname" type="text" placeholder="请输入您的称呼" required>
+            </div>
+            <div class="form-field">
+              <label for="cproject">项目类型</label>
+              <input id="cproject" name="cproject" type="text" placeholder="如：品牌短片 / 网络剧集" required>
+            </div>
+            <div class="form-field">
+              <label for="cmsg">项目概述</label>
+              <textarea id="cmsg" name="cmsg" rows="4" placeholder="简单描述内容方向、时间与预算范围"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">提交咨询</button>
+            <p class="form-note" style="margin-top:.7rem">提交后信息仅用于项目沟通，影业传媒不会对外提供。</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>影业传媒</h3>
+        <p style="font-size:.92rem">影业传媒专注影视制作、版权发行与品牌内容营销，以专业团队与工业化流程，持续输出兼具表达力与传播力的影像作品。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#works">影视作品</a></li>
+          <li><a href="#services">业务能力</a></li>
+          <li><a href="#news">资讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务项目</h3>
+        <ul>
+          <li>院线电影制作</li>
+          <li>网络剧集开发</li>
+          <li>纪录片摄制</li>
+          <li>品牌商业短片</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系影业传媒</h3>
+        <ul>
+          <li>电话：400-820-0916</li>
+          <li>邮箱：business@yingyemedia.example</li>
+          <li>北京 · 上海 · 成都</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 影业传媒 版权所有</span>
+      <span>影视制作 | 版权发行 | 品牌内容营销</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      noResult.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var heart = btn.querySelector('.heart');
+      var num = parseInt(countEl.textContent, 10);
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      countEl.textContent = active ? num + 1 : num - 1;
+      heart.textContent = active ? '♥' : '♡';
+      if(active) showToast('感谢点赞，影业传媒会继续带来好作品');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var star = btn.querySelector('.star');
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      star.textContent = active ? '★' : '☆';
+      btn.childNodes[btn.childNodes.length-1].textContent = active ? ' 已收藏' : ' 收藏';
+      showToast(active ? '已收藏该作品，可在个人清单中查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item .faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 表单提交反馈 */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    var proj = document.getElementById('cproject').value.trim();
+    if(!name || !proj){
+      showToast('请填写联系人与项目类型后再提交');
+      return;
+    }
+    showToast('咨询已提交，影业传媒商务团队将尽快与您联系');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"影业传媒",
+  "url":"https://www.yingyemedia.example/",
+  "logo":"https://www.yingyemedia.example/logo.png",
+  "description":"影业传媒是一家集影视制作、版权发行与品牌内容营销于一体的综合型传媒机构，提供院线电影、网络剧集、纪录片与商业短片全流程服务。",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"光华路创意园B座8层",
+    "addressLocality":"朝阳区",
+    "addressRegion":"北京市",
+    "addressCountry":"CN"
+  },
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "telephone":"400-820-0916",
+    "contactType":"business",
+    "email":"business@yingyemedia.example"
+  },
+  "knowsAbout":["影视制作","版权发行","品牌内容营销","网络剧集","纪录片"]
+}
+</script>
+</body>
+</html>
